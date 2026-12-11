@@ -1,0 +1,20 @@
+const arr = [5, 3, 8, 1, 2]
+
+const selectionSort = (arr) =>{
+  let sorted = [];
+  let len = arr.length;
+  for(let i=0; i<len; i++){
+   let max = Number.MAX_VALUE;
+    let count = 0;
+   for(let j=0 ;j<arr.length ;j++){
+      if(max > arr[j]){ 
+        max = arr[j];
+        count = j
+    }
+   }
+      sorted.push(max)
+      arr.splice(count, 1);
+  }
+  console.log(sorted)
+}
+selectionSort(arr)
